@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Simple Code</title>
+	<style>
+		body{font-family:Segoe UI,Arial,sans-serif;padding:2rem}
+		button{padding:.5rem 1rem;font-size:1rem}
+	</style>
+</head>
+<body>
+	<h1>Simple Code Example</h1>
+	<p id="msg">Click the button to see a message.</p>
+	<button id="btn">Click me</button>
+
+	<script>
+		const btn = document.getElementById('btn');
+		const msg = document.getElementById('msg');
+
+		btn.addEventListener('click', () => {
+			const now = new Date().toLocaleTimeString();
+			msg.textContent = `Button clicked at ${now}`;
+			console.log('Button clicked at', now);
+		});
+	</script>
+</body>
+</html>
